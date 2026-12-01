@@ -1,0 +1,29 @@
+The joke idea: the phone's last words are cut off by its own death. It
+heroically holds 1% since lunch just to accuse the owner's 47 unclosed
+background apps of killing it — and dies mid-sentence, mid-blame, so the
+reader has to finish the accusation in their own head.
+
+Why it fits the judge brief:
+- It is the phone's own last words at 1%, in the phone's voice — no narrator.
+- Real setup and punchline: the setup promises a grand final statement, the
+  punchline is the phone dying before it can deliver the blame.
+- Fresh angle: no begging the charger, no promising to be good next time.
+  The death itself is the gag — a device dying mid-sentence.
+- Specific true details: 1% lasting suspiciously long (since lunch), and
+  the pile of background apps nobody ever closes draining the battery.
+- Tight: 78 characters, every word working; the em dash is the punchline.
+
+Three candidates considered:
+1. "My autocorrect just died, so hear me clearly for once: I never meant
+   'ducking'." — Good phone detail (autocorrect), but the "ducking" gag is a
+   tired meme; the laugh is borrowed, not earned.
+2. "Tell the charger I held 1% for three hours — I'm not dying, I'm
+   unionizing." — Fresh slogan, but the punchline is a label, not a payoff;
+   it reports the joke instead of landing one.
+3. WINNER: "I held 1% since lunch just so I could tell you: your 47 open
+   apps are why I'm—" — Beats the others because the joke is performed
+   rather than told: the phone literally dies on the reader, the setup
+   (heroic endurance at 1%) collides with the accusation (your apps did
+   this), and the cut-off em dash makes the reader complete the punchline
+   themselves. Nothing else in the field is likely to kill its speaker
+   mid-sentence.
